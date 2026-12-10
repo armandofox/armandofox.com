@@ -41,6 +41,8 @@ Grossman, and others)
 
 # News
 
+* December 2026: recordings posted from the California Education Learning Lab's [INSPIRE workshop](https://calearninglab.org/inspire-2026-recap/#breakout-sessions), including a session on "The Future of Assessment" in which I represented Berkeley and Rolin Moe (UCOP) represented the UC system perspective.
+
 * November 2026: Berkeley's CBTF efforts continue to ramp up.  I just presented a [paper](https://doi.org/10.1145/3795867.3830974) and [talk](https://youtu.be/zqFvyTLhOS8) at SIGCSE-Virtual 2026 on how we bootstrapped the whole project.
 
 * October 2026: A [series of three articles](https://cmd-it.org/project/leap-alliance/#:~:text=have%20authored%20three%20articles) on how the CMD-IT LEAP Alliance's dissemination of best practices among CS-PhD-granting institutions is helping to diversify the <u>LEA</u>dership and <u>P</u>rofessoriate in computing.
